@@ -30,6 +30,9 @@ This project demonstrates core data analysis skills including SQL, Excel, and Py
 - Python/
 
 ---
+## 🔗 Spreadsheet Link
+[## 🔗 Spreadsheet Link
+[https://docs.google.com/spreadsheets/d/1Fkw7Xx1EGrz3okDX1qfSERbB6XUKZRpXx8UiYRoS6Jg/edit?usp=sharing]
 
 ## 🚀 Tools Used
 - MySQL Workbench
